@@ -1,0 +1,13 @@
+włączać:ein|schalten
+urządzenie:das Gerät
+klikać:klicken
+chętniej:lieber
+Wolę grać.:Ich spiele lieber.
+link:der Link
+klikać na link:auf einen Link klicken
+komunikator:der Messenger
+pisać wiadomości przez komunikator:über einen Messenger schreiben
+wiadomość:die Nachricht
+sieć / internet:das Netz
+w sieci:im Netz
+otwierać:öffnen

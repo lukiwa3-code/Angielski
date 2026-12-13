@@ -1,0 +1,13 @@
+aplikacja:die App
+wyłączać:aus|schalten
+wyłączać smartfon:das Smartphone ausschalten
+przy:bei
+podczas nauki:beim Lernen
+korzystać / używać:benutzen
+korzystać z internetu:das Internet benutzen
+nazwa użytkownika:der Benutzername
+podawać nazwę użytkownika:den Benutzernamen eingeben
+ściągać / instalować:downloaden
+instalować aplikację:eine App downloaden
+wpisywać:ein|geben
+Wpisujesz swoje hasło.:Du gibst dein Passwort ein.
