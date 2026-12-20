@@ -1,0 +1,16 @@
+ja mam:I have got
+ty masz:you have got
+on ma:he has got
+ona ma:she has got
+ono ma:it has got
+my mamy:we have got
+wy macie:you have got
+oni / one mają:they have got
+ja nie mam:I haven't got
+ty nie masz:you haven't got
+on nie ma:he hasn't got
+ona nie ma:she hasn't got
+ono nie ma:it hasn't got
+my nie mamy:we haven't got
+wy nie macie:you haven't got
+oni / one nie mają:they haven't got

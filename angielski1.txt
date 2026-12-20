@@ -1,0 +1,15 @@
+ja:I
+ty:you
+on:he
+ona:she
+ono:it
+my:we
+wy:you
+oni / one:they
+być:to be
+mieć:have got
+nie mieć:haven't got
+czytać:read
+książka:book
+Czytam książkę.:I read a book.
+Ona czyta książkę.:She reads a book.
