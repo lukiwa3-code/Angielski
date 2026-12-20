@@ -2,8 +2,8 @@ https://raw.githubusercontent.com/lukiwa3-code/Angielski/main/slownik_przedmioty
 https://raw.githubusercontent.com/lukiwa3-code/Angielski/main/slowka_czynnosci(1).txt
 https://raw.githubusercontent.com/lukiwa3-code/Angielski/main/slownik_godziny.txt
 https://raw.githubusercontent.com/lukiwa3-code/Angielski/main/int.txt
-https://raw.githubusercontent.com/lukiwa3-code/Angielski/main/Angielski1.txt
-https://raw.githubusercontent.com/lukiwa3-code/Angielski/main/Angielski2.txt
+https://raw.githubusercontent.com/lukiwa3-code/Angielski/main/angielski1.txt
+https://raw.githubusercontent.com/lukiwa3-code/Angielski/main/angielski2.txt
 https://raw.githubusercontent.com/lukiwa3-code/Angielski/main/int1.txt
 https://raw.githubusercontent.com/lukiwa3-code/Angielski/main/int2.txt
 https://raw.githubusercontent.com/lukiwa3-code/Angielski/main/int3.txt
